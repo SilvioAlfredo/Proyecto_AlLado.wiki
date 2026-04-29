@@ -15,7 +15,7 @@ Haz clic en las secciones para explorar la documentación detallada:
 
 - Modelo de Negocio: Detalles sobre la estrategia Freemium, publicidad local y sistema de donaciones.
 
-## 👥 2. [Definición de Usuarios]()
+## 👥 2. [Definición de Usuarios](https://github.com/SilvioAlfredo/Proyecto_AlLado/wiki/Definici%C3%B3n-de-Usuarios)
 
 - Roles Principales: Descripción detallada de las funciones del Empleador y el Trabajador.
 

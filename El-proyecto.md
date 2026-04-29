@@ -11,17 +11,17 @@ AlLado es una plataforma digital diseñada para conectar profesionales y emplead
 La plataforma se sostiene mediante tres pilares estratégicos:
 A. Estrategia Freemium
 
-    Gratis: Hasta 3 ofertas mensuales y acceso al mapa de profesionales.
+- Gratis: Hasta 3 ofertas mensuales y acceso al mapa de profesionales.
 
-    Pro (Suscripción): * Trabajadores: Posicionamiento prioritario ("Destacado") y acceso anticipado a ofertas.
+- Pro (Suscripción): * Trabajadores: Posicionamiento prioritario ("Destacado") y acceso anticipado a ofertas.
 
-        Empleadores: Publicaciones ilimitadas y sello de confianza (identidad verificada).
+- Empleadores: Publicaciones ilimitadas y sello de confianza (identidad verificada).
 
 B. Publicidad Hiper-local
 
 Venta de espacios publicitarios a comercios del barrio (ferreterías, pinturerías) relacionados con las búsquedas del usuario.
 C. Sostenibilidad Comunitaria
 
-    Sistema de Donaciones: Opción de "invitar un café" al equipo al finalizar un trabajo.
+- Sistema de Donaciones: Opción de "invitar un café" al equipo al finalizar un trabajo.
 
-    Sponsorship: Alianzas con municipios o centros vecinales para digitalizar el empleo local.
+- Sponsorship: Alianzas con municipios o centros vecinales para digitalizar el empleo local.

@@ -23,6 +23,6 @@ Haz clic en las secciones para explorar la documentación detallada:
 
 ## 🛠️ 3. [Especificaciones Técnicas]()
 
-    Requerimientos Funcionales: Módulos de registro, perfiles, sistema de valoraciones, notificaciones y paneles de estadísticas.
+- Requerimientos Funcionales: Módulos de registro, perfiles, sistema de valoraciones, notificaciones y paneles de estadísticas.
 
-    Arquitectura de Datos: (Enlace a diagramas de base de datos o lógica de persistencia).
+- Arquitectura de Datos: (Enlace a diagramas de base de datos o lógica de persistencia).

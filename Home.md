@@ -20,3 +20,9 @@ Haz clic en las secciones para explorar la documentación detallada:
 - Roles Principales: Descripción detallada de las funciones del Empleador y el Trabajador.
 
 - Historias de Usuario: Listado completo de HUs (HU-01 a HU-13) con sus respectivos criterios de aceptación y puntos de historia.
+
+## 🛠️ 3. [Especificaciones Técnicas]()
+
+    Requerimientos Funcionales: Módulos de registro, perfiles, sistema de valoraciones, notificaciones y paneles de estadísticas.
+
+    Arquitectura de Datos: (Enlace a diagramas de base de datos o lógica de persistencia).

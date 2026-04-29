@@ -9,14 +9,14 @@ AlLado busca transformar el vínculo laboral local mediante un modelo de Postula
 
 Haz clic en las secciones para explorar la documentación detallada:
 
-## 🚀 1. El Proyecto
+## 🚀 1. [El Proyecto](https://github.com/SilvioAlfredo/Proyecto_AlLado/wiki/Visi%C3%B3n-General)
 
-    [Visión General](...): Misión, objetivos y el funcionamiento de la dinámica de postulación.
+- Visión General: Misión, objetivos y el funcionamiento de la dinámica de postulación.
 
-    [Modelo de Negocio](...): Detalles sobre la estrategia Freemium, publicidad local y sistema de donaciones.
+- Modelo de Negocio: Detalles sobre la estrategia Freemium, publicidad local y sistema de donaciones.
 
-## 👥 2. Definición de Usuarios
+## 👥 2. [Definición de Usuarios]()
 
-    [Roles Principales](...): Descripción detallada de las funciones del Empleador y el Trabajador.
+- Roles Principales: Descripción detallada de las funciones del Empleador y el Trabajador.
 
-    [Historias de Usuario](...): Listado completo de HUs (HU-01 a HU-13) con sus respectivos criterios de aceptación y puntos de historia.
+- Historias de Usuario: Listado completo de HUs (HU-01 a HU-13) con sus respectivos criterios de aceptación y puntos de historia.

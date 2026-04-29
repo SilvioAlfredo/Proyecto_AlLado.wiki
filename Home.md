@@ -9,13 +9,13 @@ AlLado busca transformar el vínculo laboral local mediante un modelo de Postula
 
 Haz clic en las secciones para explorar la documentación detallada:
 
-# 🚀 1. El Proyecto
+## 🚀 1. El Proyecto
 
     [Visión General](...): Misión, objetivos y el funcionamiento de la dinámica de postulación.
 
     [Modelo de Negocio](...): Detalles sobre la estrategia Freemium, publicidad local y sistema de donaciones.
 
-# 👥 2. Definición de Usuarios
+## 👥 2. Definición de Usuarios
 
     [Roles Principales](...): Descripción detallada de las funciones del Empleador y el Trabajador.
 

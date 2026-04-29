@@ -9,6 +9,7 @@ AlLado es una plataforma digital diseñada para conectar profesionales y emplead
 ## 2. Modelo de Negocio
 
 La plataforma se sostiene mediante tres pilares estratégicos:
+
 A. Estrategia Freemium
 
 - Gratis: Hasta 3 ofertas mensuales y acceso al mapa de profesionales.

@@ -1,28 +1,48 @@
-# 🏠 Inicio: Proyecto AlLado
+# 🏠 Inicio (Home) - Wiki del Proyecto AlLado
 
-Bienvenido a la documentación oficial de AlLado, la plataforma de conexión laboral de proximidad.
-# 📌 Introducción rápida
+Bienvenido/a a la documentación técnica y de gestión de **AlLado**, una plataforma digital innovadora diseñada para transformar la manera en que los profesionales y los empleadores conectan dentro de su propia comunidad. En un mundo cada vez más globalizado, AlLado apuesta por la **proximidad**, visibilizando el talento local y facilitando soluciones rápidas a necesidades cotidianas.
 
-AlLado busca transformar el vínculo laboral local mediante un modelo de Postulación Inversa. Nuestra misión es visibilizar el talento de barrio y facilitar soluciones rápidas a necesidades cotidianas, fortaleciendo la microeconomía de la zona.
+Nuestra misión es dinamizar la economía de barrio, permitiendo que los vecinos se ayuden entre sí a través de un ecosistema de trabajo eficiente, transparente y cercano.
 
-# 🗺️ Mapa de la Wiki
+> ⚡ **Concepto Clave - Postulación Inversa:** > A diferencia de las bolsas de trabajo convencionales, AlLado implementa un modelo de **Postulación Inversa**. El empleador detalla una necesidad específica en la plataforma (ej. *"Necesito reparar una persiana este sábado"*). De inmediato, el sistema identifica y notifica en tiempo real a los profesionales con las habilidades requeridas en el radio geográfico cercano, permitiendo una conexión instantánea.
 
-Haz clic en las secciones para explorar la documentación detallada:
+---
 
-## 🚀 1. [El Proyecto](https://github.com/SilvioAlfredo/Proyecto_AlLado/wiki/El-proyecto)
+## 🚀 Objetivos del Proyecto
 
-- Visión General: Misión, objetivos y el funcionamiento de la dinámica de postulación.
+* **Visibilidad Local:** Dar voz y presencia digital a técnicos, artesanos y profesionales que operan de forma independiente en su comunidad.
+* **Agilidad:** Reducir los tiempos de respuesta ante emergencias domésticas o proyectos rápidos.
+* **Confianza:** Fomentar relaciones laborales basadas en la cercanía física y el sistema de valoraciones entre vecinos.
+* **Sostenibilidad:** Reducir los tiempos de desplazamiento de los trabajadores y fortalecer la microeconomía de la zona.
 
-- Modelo de Negocio: Detalles sobre la estrategia Freemium, publicidad local y sistema de donaciones.
+---
 
-## 👥 2. [Definición de Usuarios](https://github.com/SilvioAlfredo/Proyecto_AlLado/wiki/Definici%C3%B3n-de-Usuarios)
+## 👥 Roles Principales del Sistema
 
-- Roles Principales: Descripción detallada de las funciones del Empleador y el Trabajador.
+El corazón de la plataforma late gracias a la interacción bidireccional entre dos actores fundamentales:
 
-- Historias de Usuario: Listado completo de HUs (HU-01 a HU-13) con sus respectivos criterios de aceptación y puntos de historia.
+1. **El Empleador (Vecino con una necesidad):** Es el motor de oportunidades. Puede navegar por un catálogo de profesionales cercanos o publicar ofertas específicas para recibir propuestas.
+2. **El Trabajador (Profesional de la zona):** Cuenta con una vitrina digital para exponer sus habilidades. Puede recibir ofertas directas basadas en su reputación o buscar activamente tareas que se ajusten a su perfil y ubicación.
+3. **El Administrador (Gestor de la plataforma):** Encargado de CRM, medición de métricas clave y moderación del ecosistema.
 
-## 🛠️ 3. [Especificaciones Técnicas]()
+---
 
-- Requerimientos Funcionales: Módulos de registro, perfiles, sistema de valoraciones, notificaciones y paneles de estadísticas.
+## 💼 Resumen del Modelo de Negocio
 
-- Arquitectura de Datos: (Enlace a diagramas de base de datos o lógica de persistencia).
+La viabilidad y sostenibilidad de la plataforma se apoya en tres pilares estratégicos:
+
+* **Estrategia Freemium:** Acceso básico gratuito para todos los usuarios, con un **Nivel Pro** mediante suscripción mensual. Los trabajadores Pro obtienen posicionamiento prioritario ("Destacado") y estadísticas, mientras que los empleadores obtienen publicaciones ilimitadas y acceso al "Sello de Confianza".
+* **Publicidad de Cercanía (Hyper-local Ads):** Venta de espacios publicitarios discretos a comercios del barrio (ferreterías, pinturerías, etc.) relacionados con las búsquedas del usuario.
+* **Sistema de Donaciones y Crowdfunding:** Implementación de un "Tip de Gratitud" voluntario al finalizar un trabajo exitoso para el mantenimiento de servidores, y alianzas de patrocinio con municipios o centros vecinales.
+
+---
+
+## 📖 Índice de Documentación (Acceso Rápido)
+
+Explorá las diferentes secciones de la Wiki para conocer a fondo los detalles del desarrollo:
+
+| 📋 Requerimientos y Casos | 🧑‍💻 Filosofía Ágil | 💰 Estrategia de Negocio |
+| :--- | :--- | :--- |
+| 🔹 [Requerimientos Funcionales](Requerimientos-Funcionales) | 🔹 [Historias de Usuario (HU)](Historias-de-Usuario) | 🔹 [Modelo de Negocio Detallado](Modelo-de-Negocio) |
+| 🔹 [Roles del Sistema](Roles-Principales) | 🔹 [Criterios de Aceptación](Historias-de-Usuario) | 🔹 [Estrategia de Monetización](Modelo-de-Negocio) |
+

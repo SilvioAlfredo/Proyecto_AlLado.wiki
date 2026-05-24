@@ -1,4 +1,3 @@
-# Roles Principales
 
 ## El Empleador (Vecino con una necesiad)
 ### No es solo un espectador; es un motor de oportunidades. Puede navegar por un catálogo de profesionales cercanos o publicar ofertas específicas para recibir propuestas.

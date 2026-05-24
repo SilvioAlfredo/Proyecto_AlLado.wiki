@@ -1,5 +1,3 @@
-# Historias de Usuario - AlLado
-
 **Índice**
 
 - [**HU-01**](#hu-01)

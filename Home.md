@@ -43,6 +43,6 @@ Explorá las diferentes secciones de la Wiki para conocer a fondo los detalles d
 
 | 📋 Requerimientos y Casos | 🧑‍💻 Filosofía Ágil | 💰 Estrategia de Negocio |
 | :--- | :--- | :--- |
-| 🔹 [Requerimientos Funcionales](Requerimients-Funcionales) | 🔹 [Historias de Usuario (HU)](Historias-de-Usuario) | 🔹 [Modelo de Negocio Detallado](Modelo-de-Negocio) |
+| 🔹 [Requerimientos Funcionales](Requerimientos-Funcionales) | 🔹 [Historias de Usuario (HU)](Historias-de-Usuario) | 🔹 [Modelo de Negocio Detallado](Modelo-de-Negocio) |
 | 🔹 [Roles del Sistema](Roles-Principales) | 🔹 [Criterios de Aceptación](Historias-de-Usuario) | 🔹 [Estrategia de Monetización](Modelo-de-Negocio) |
 

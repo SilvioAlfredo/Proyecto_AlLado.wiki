@@ -48,9 +48,11 @@ Explorá las diferentes secciones de la Wiki para conocer a fondo los detalles d
 | 🔹 [Roles del Sistema](./Roles-Principales) | 🔹 [Criterios de Aceptación](./Criterios-de-Aceptacion) | 🔹 [Estrategia de Monetización](./Modelo-de-Negocio) |
 
 ---
-
 ## 🧭 Próximos Pasos
 
-- Completar diagramas UML y subirlos al Wiki.  
-- Registrar ceremonias de los Sprints.  
-- Documentar endpoints del backend y pruebas con Postman.  
+- Iniciar el desarrollo del backend con Spring Boot.  
+- Implementar entidades principales (Usuario, Necesidad, Postulación, Valoración).  
+- Crear controladores REST para las Historias de Usuario HU01–HU04.  
+- Configurar la base de datos PostgreSQL y probar endpoints con Postman.  
+- Documentar los primeros endpoints en el Wiki.  
+

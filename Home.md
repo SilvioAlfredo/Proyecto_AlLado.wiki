@@ -9,7 +9,7 @@ AlLado busca transformar el vínculo laboral local mediante un modelo de Postula
 
 Haz clic en las secciones para explorar la documentación detallada:
 
-## 🚀 1. [El Proyecto](https://github.com/SilvioAlfredo/Proyecto_AlLado/wiki/Visi%C3%B3n-General)
+## 🚀 1. [El Proyecto](https://github.com/SilvioAlfredo/Proyecto_AlLado/wiki/El-proyecto)
 
 - Visión General: Misión, objetivos y el funcionamiento de la dinámica de postulación.
 

@@ -197,7 +197,7 @@
 | **CA-01** | Envío y flujo de reporte preventivo | Un Empleador o Trabajador autenticado detecta un fraude o acoso en la plataforma | Presiona el botón "Reportar", selecciona el motivo, añade evidencia y confirma el envío | El sistema persiste la denuncia en estado `PENDIENTE` y genera una alerta en la interfaz del Administrador para su moderación. |
 | **CA-02** | Restricción de alcance geográfico del foro | Un usuario ingresa al foro de soporte e interacción vecinal | Intenta leer o escribir mensajes en los hilos de discusión del foro | El sistema valida automáticamente su ubicación de registro, permitiéndole interactuar solo en el foro asignado a su mismo sector barrial. |
 
-# Requerimientos Funcionales - Al_lado
+# Requerimientos Funcionales
 
 
 ## RF-01 | Registro de Usuarios

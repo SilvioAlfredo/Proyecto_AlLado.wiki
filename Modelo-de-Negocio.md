@@ -1,5 +1,3 @@
-# Modelo de negocio
-
 AlLado combina un modelo **freemium** con ingresos por **publicidad de cercanía** y un canal de **aportes y donaciones** que también sirve para activar el nivel pago.
 
 ---

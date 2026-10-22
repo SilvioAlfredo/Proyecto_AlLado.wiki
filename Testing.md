@@ -70,7 +70,7 @@ Reportes de la corrida:
 Los reportes los escribe el runner al correr cada suite; no están versionados (el `.gitignore`
 excluye `target/`).
 
-[Link](https://docs.google.com/spreadsheets/d/149oPuULUnzJYKlzd5cjcxGzmTKzwTvBOrQDWHCBOpVc/edit?usp=sharing)
+[Link](https://docs.google.com/spreadsheets/d/1tX4DbshklfdWaZH1mMSkKUrsJaatEiMuCLKow1I560Y/edit?usp=sharing)
 
 ## Convenciones
 

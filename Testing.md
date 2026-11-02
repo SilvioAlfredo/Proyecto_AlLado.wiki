@@ -25,8 +25,8 @@
 | --- | --- | --- |
 | Silvio Riveros | Coordinación / QA | Estrategia, criterios de suspensión y salida, revisión del milestone. |
 | Chiara Madera | QA frontend / accesibilidad | Casos UI/E2E, teclado, foco y revisión WCAG. |
-| Julio Lasa | QA API / datos | Casos REST, Postman/Newman y base de datos QA. |
-| Williams Gonzalez | QA backend / seguridad | Casos JUnit/Mockito, cobertura y autorización. |
+| Williams Gonzalez | QA API / datos | Casos REST, Postman/Newman y base de datos QA. |
+| Julio Lasa | QA backend / seguridad | Casos JUnit/Mockito, cobertura y autorización. |
 
 > Esta matriz asigna responsabilidades; la autoría efectiva de tests o hallazgos requiere comprobar commits, PR o Issues antes de dar por satisfecho el criterio de participación.
 

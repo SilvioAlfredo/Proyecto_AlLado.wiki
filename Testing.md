@@ -3,7 +3,7 @@
 [Plan de Pruebas de AlLado](https://drive.google.com/file/d/1QlsntzO1HhoWeQW3NUZi-1efouC7lyrZ/view?usp=drive_link)
 ### Plantilla de Casos de Prueba
 
-[Planilla de casos — archivo de la entrega local](https://docs.google.com/spreadsheets/d/1Y82Ia6SS0SzX7E3my_P3z5BgZjagfftz_FIoxCRGSMk/edit?usp=drive_link) 
+[Planilla de Casos de Prueba](https://docs.google.com/spreadsheets/d/1Y82Ia6SS0SzX7E3my_P3z5BgZjagfftz_FIoxCRGSMk/edit?usp=drive_link) 
 
 ### Reportes de Bugs
 

@@ -28,8 +28,6 @@
 | Williams Gonzalez | QA API / datos | Casos REST, Postman/Newman y base de datos QA. |
 | Julio Lasa | QA backend / seguridad | Casos JUnit/Mockito, cobertura y autorización. |
 
-> Esta matriz asigna responsabilidades; la autoría efectiva de tests o hallazgos requiere comprobar commits, PR o Issues antes de dar por satisfecho el criterio de participación.
-
 ---
 
 ## 2. Alcance de las Pruebas

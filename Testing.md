@@ -184,7 +184,7 @@ La evaluación combina cortes que no deben sumarse ni presentarse como una certi
 - **Checklist manual (01/11/2026):** 10 puntos, 5 aprobados, 3 fallidos y 2 pendientes; cobertura parcial.
 - **Conclusión:** hay defectos y comprobaciones abiertas. **No se acredita conformidad WCAG 2.2 AA.**
 
-### Defectos Principales Reportados (hallazgos locales; Issues por verificar)
+### Defectos Principales Reportados
 
 | Código local | Hallazgo documentado | Referencia WCAG | Estado / evidencia |
 | --- | --- | --- | --- |
@@ -202,13 +202,13 @@ La evidencia debe relacionar **caso, ejecución, resultado y artefacto**. Un est
 
 ### 6.1. Tipo de Evidencia por Capa
 
-| Capa | Evidencia disponible en la entrega local | Evidencia adicional a verificar/enlazar |
+| Capa | Evidencia  | Video |
 | --- | --- | --- |
-| Backend | [Plantilla Backend](https://docs.google.com/spreadsheets/d/1_XEAJ7XXB6x9-zXIGncXQVUJMzCUmEkyPJjMa_K0Aps/edit?usp=drive_link). | Reportes Surefire originales, salida de corrida y JaCoCo del commit probado. |
-| API | [Planilla API](https://docs.google.com/spreadsheets/d/1uQV_dEze55aU7qonkqlfVjPQStEeupruTyEOftGUnlE/edit?usp=drive_link) con cinco criterios PASÓ. | Colección, ambiente QA sin secretos y reporte Newman integral HTML/XML. |
-| E2E | [Planilla E2E](https://docs.google.com/spreadsheets/d/1LfcThVseJR-_LLlAropjGyvWkJ661CcP4qYwfv3MJHY/edit?usp=drive_link). | Reporte Playwright y trazas/capturas; separar FAIL deliberado de defectos funcionales. |
-| Accesibilidad | [Informe](https://drive.google.com/file/d/1CRmx4Xet3BebpbmBV2ve9f5kpkgX1w3l/view?usp=drive_link), [checklist](Entrega_AlLado_Sprint4/AlLado_Sprint4_Checklist_Accesibilidad.xlsx) y [PDF Lighthouse](https://drive.google.com/file/d/1Wqi6HDGxABymdOooRMoFX_1DABhewzWU/view?usp=drive_link). | JSON/reportes axe originales, revisión manual pendiente, retest y URL de Issues reales. |
-| Defectos y trazabilidad | [Matriz](https://docs.google.com/spreadsheets/d/1J42OJj_RgvnTFseuu2S3XzM814aThB58dQgNkTo-0Bs/edit?usp=drive_link) y [milestone](https://drive.google.com/file/d/1s4UPL8UBAD-9IaB6kYjgOTAM7kwR2Cs5/view?usp=drive_link). | Números reales de Issues, pasos de reproducción, resolución y retest. |
+| Backend | [Plantilla Backend](https://docs.google.com/spreadsheets/d/1_XEAJ7XXB6x9-zXIGncXQVUJMzCUmEkyPJjMa_K0Aps/edit?usp=drive_link). | [Link](https://drive.google.com/file/d/1kHAgYchwpXoFkH5_UEl6Nti6Z13xHzXb/view?usp=drive_link) |
+| API | [Planilla API](https://docs.google.com/spreadsheets/d/1uQV_dEze55aU7qonkqlfVjPQStEeupruTyEOftGUnlE/edit?usp=drive_link) | [Link](https://drive.google.com/file/d/1aNCtZEJEwMZbmcFGoScLc-mjT0ZdTbkI/view?usp=drive_link) |
+| E2E | [Planilla E2E](https://docs.google.com/spreadsheets/d/1LfcThVseJR-_LLlAropjGyvWkJ661CcP4qYwfv3MJHY/edit?usp=drive_link). |[Link](https://drive.google.com/file/d/1HD5gO33xr2Ce2vj4agHo8yZo0kf1dFNN/view?usp=drive_link)|
+| Accesibilidad | [Informe](https://drive.google.com/file/d/1CRmx4Xet3BebpbmBV2ve9f5kpkgX1w3l/view?usp=drive_link), [checklist](Entrega_AlLado_Sprint4/AlLado_Sprint4_Checklist_Accesibilidad.xlsx) y [PDF Lighthouse](https://drive.google.com/file/d/1Wqi6HDGxABymdOooRMoFX_1DABhewzWU/view?usp=drive_link). | [Link](https://drive.google.com/file/d/1bzH63Y6c4XaGFU7g6k9uO47xfuPPLyvi/view?usp=drive_link) |
+| Defectos y trazabilidad | [Matriz](https://docs.google.com/spreadsheets/d/1J42OJj_RgvnTFseuu2S3XzM814aThB58dQgNkTo-0Bs/edit?usp=drive_link) y [milestone](https://drive.google.com/file/d/1s4UPL8UBAD-9IaB6kYjgOTAM7kwR2Cs5/view?usp=drive_link). |[Link](https://drive.google.com/file/d/1Bh0LnwC49mIS4sp1c2P0XOL4-hQMn7bR/view?usp=drive_link)|
 
 ### 6.2. Contenido Mínimo de la Evidencia
 

@@ -9,6 +9,8 @@
 
 [Reporte de Bugs de AlLado](https://docs.google.com/spreadsheets/d/149oPuULUnzJYKlzd5cjcxGzmTKzwTvBOrQDWHCBOpVc/edit?usp=drive_link) 
 
+> **Evidencias E2E — Sprint 4:** [documentación](https://drive.google.com/drive/folders/1N81isbETkTemKu2xZkTRyndzC3OLemrO) · [evidencias](https://drive.google.com/drive/folders/1EzkdOHc9sFyKv6p1HXZrsIekSRmLLDIl) · suite `Testing/e2e-playwright/` · **7/7 PASS**.
+
 ---
 
 ## 1. Información General y Equipo

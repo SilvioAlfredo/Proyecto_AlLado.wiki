@@ -78,7 +78,7 @@
 La distribución ilustra **tipos de evidencia distintos**, no cantidades intercambiables de casos aprobados:
 
 ```text
-             / UI / E2E \           Playwright: 10 PASS y 1 FAIL deliberado en planilla
+             / UI / E2E \           Playwright: 7 PASS (4 CRUD + 3 P1)
             /------------\
            / API / REST   \         Postman: 5 casos PASÓ en planilla; Newman integral sin acreditar
           /----------------\
@@ -93,8 +93,17 @@ La distribución ilustra **tipos de evidencia distintos**, no cantidades interca
 | --- | --- | --- | --- |
 | **Base: Backend (AUT-BE)** | Servicios, validaciones, contratos HTTP y roles. | JUnit 5, Mockito, MockMvc; JaCoCo para cobertura. | Planilla: AUT-BE-01 a 05 `PASS`, AUT-BE-06 `FALLA`. Refiere otra corrida de 218 tests sin fallos (commit `b78a0b6`, 01/11/2026); faltan reportes originales aquí. |
 | **Centro: API (AUT-API)** | HTTP, CRUD y negativos contra servidor. | Postman y Newman. | Cinco criterios AUT-API `PASÓ` con referencias de evidencia en planilla; no se comprobó ejecución integral Newman. El número de requests de una colección no es número de casos aprobados. |
-| **Cúspide: UI / E2E** | Flujos de usuario. | Playwright, TypeScript y POM. | Planilla: diez casos funcionales `PASS` y un `FAIL` intencional de instrumentación (10/11); faltan reportes originales verificables aquí. |
+| **Cúspide: UI / E2E** | Flujos de usuario. | Playwright, TypeScript y POM. | **7/7 PASS** en `Testing/e2e-playwright/` (10/11/2026): 3 flujos CRUD + retiro de postulación + 3 casos P1. Reporte HTML, JUnit, 12 capturas y trace del fallo deliberado en `results/`. PR [#121](https://github.com/SilvioAlfredo/Proyecto_AlLado/pull/121), commit `ef351dc`. |
 | **Transversal: Accesibilidad** | Pantallas y recorridos web. | axe-core, Lighthouse y checklist manual. | axe ampliado: 94 combinaciones con resultado, 83 con infracciones; checklist: 5 aprobados, 3 fallidos, 2 pendientes. No acredita WCAG 2.2 AA. |
+
+### Actualización E2E — 10/11/2026
+
+- Suite oficial: **`Testing/e2e-playwright/`** (Playwright Test + TypeScript + POM).
+- Resultado: **7/7 PASS** — 3 flujos CRUD, retiro de postulación (Delete) y 3 casos P1.
+- Evidencia: `Testing/e2e-playwright/results/` (reporte HTML, JUnit, JSON, 12 capturas, log y trace del fallo deliberado).
+- PR mergeado: [#121](https://github.com/SilvioAlfredo/Proyecto_AlLado/pull/121) · commit `ef351dc`.
+- Planilla: 361 IDs, 18 columnas y 7 casos E2E (PR [#123](https://github.com/SilvioAlfredo/Proyecto_AlLado/pull/123)).
+- Drive: `docs/04_E2E_Playwright_Documentacion` y `evidencias/04_E2E_Playwright_Evidencias`.
 
 ---
 
@@ -135,12 +144,21 @@ newman run Postman_Collection.json \
 #### C. End-to-End (Playwright + POM)
 
 ```bash
-# Desde el directorio del proyecto Playwright, con frontend/backend QA disponibles
+cd Testing/e2e-playwright
 npm install
 npx playwright install chromium
+
+# Frontend QA en http://localhost:3001 y backend en http://localhost:8081
+# (NEXT_PUBLIC_API_URL se fija al compilar el frontend)
+E2E_BASE_URL=http://localhost:3001 \
+E2E_API_URL=http://localhost:8081 \
 npx playwright test
-npx playwright show-report
+
+# Reporte HTML: results/html-report/index.html
+npx playwright show-report results/html-report
 ```
+
+La suite completa y su evidencia están documentadas en `Testing/e2e-playwright/README.md` y `results/EJECUCION.md`.
 
 #### D. Accesibilidad (axe-core + Lighthouse)
 

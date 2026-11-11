@@ -1,13 +1,13 @@
 ### Documento Plan de Pruebas
 
-[Plan de Pruebas de AlLado](https://drive.google.com/file/d/1QlsntzO1HhoWeQW3NUZi-1efouC7lyrZ/view?usp=drive_link)
+[Plan de Pruebas de AlLado](https://drive.google.com/file/d/1ueCuzQroXIv1qMZefCsocUsWd7E7mQU2/view?usp=sharing)
 ### Plantilla de Casos de Prueba
 
-[Planilla de Casos de Prueba](https://docs.google.com/spreadsheets/d/1Y82Ia6SS0SzX7E3my_P3z5BgZjagfftz_FIoxCRGSMk/edit?usp=drive_link) 
+[Planilla de Casos de Prueba](https://docs.google.com/spreadsheets/d/1Dh3QzSkcAOPyNZXnFlXoN8Zdh1n6IQEUf8qM7WsEL-c/edit?usp=sharing) 
 
 ### Reportes de Bugs
 
-[Reporte de Bugs de AlLado](https://docs.google.com/spreadsheets/d/149oPuULUnzJYKlzd5cjcxGzmTKzwTvBOrQDWHCBOpVc/edit?usp=drive_link) 
+[Reporte de Bugs de AlLado](https://docs.google.com/spreadsheets/d/149oPuULUnzJYKlzd5cjcxGzmTKzwTvBOrQDWHCBOpVc/edit?usp=sharing) 
 
 
 

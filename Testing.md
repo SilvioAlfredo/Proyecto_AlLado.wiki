@@ -98,13 +98,6 @@ La distribución ilustra **tipos de evidencia distintos**, no cantidades interca
 | **Cúspide: UI / E2E** | Flujos de usuario. | Playwright, TypeScript y POM. | **7/7 PASS** en `Testing/e2e-playwright/` (10/11/2026): 3 flujos CRUD + retiro de postulación + 3 casos P1. Reporte HTML, JUnit, 12 capturas y trace del fallo deliberado en `results/`. PR [#121](https://github.com/SilvioAlfredo/Proyecto_AlLado/pull/121), commit `ef351dc`. |
 | **Transversal: Accesibilidad** | Pantallas y recorridos web. | axe-core, Lighthouse y checklist manual. | axe ampliado: 94 combinaciones con resultado, 83 con infracciones; checklist: 5 aprobados, 3 fallidos, 2 pendientes. No acredita WCAG 2.2 AA. |
 
-### Actualización E2E — 10/11/2026
-
-- Suite oficial: **`Testing/e2e-playwright/`** (Playwright Test + TypeScript + POM).
-- Resultado: **7/7 PASS** — 3 flujos CRUD, retiro de postulación (Delete) y 3 casos P1.
-- Evidencia: `Testing/e2e-playwright/results/` (reporte HTML, JUnit, JSON, 12 capturas, log y trace del fallo deliberado).
-- PR mergeado: [#121](https://github.com/SilvioAlfredo/Proyecto_AlLado/pull/121) · commit `ef351dc`.
-- Planilla: 361 IDs, 18 columnas y 7 casos E2E (PR [#123](https://github.com/SilvioAlfredo/Proyecto_AlLado/pull/123)).
 
 ---
 

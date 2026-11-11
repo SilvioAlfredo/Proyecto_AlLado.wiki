@@ -105,7 +105,6 @@ La distribución ilustra **tipos de evidencia distintos**, no cantidades interca
 - Evidencia: `Testing/e2e-playwright/results/` (reporte HTML, JUnit, JSON, 12 capturas, log y trace del fallo deliberado).
 - PR mergeado: [#121](https://github.com/SilvioAlfredo/Proyecto_AlLado/pull/121) · commit `ef351dc`.
 - Planilla: 361 IDs, 18 columnas y 7 casos E2E (PR [#123](https://github.com/SilvioAlfredo/Proyecto_AlLado/pull/123)).
-- Drive: [documentación](https://drive.google.com/drive/folders/1N81isbETkTemKu2xZkTRyndzC3OLemrO) · [evidencias](https://drive.google.com/drive/folders/1EzkdOHc9sFyKv6p1HXZrsIekSRmLLDIl).
 
 ---
 

@@ -216,11 +216,11 @@ La evidencia debe relacionar **caso, ejecución, resultado y artefacto**. Un est
 
 | Capa | Evidencia  | Video |
 | --- | --- | --- |
-| Backend | [Plantilla Backend](https://docs.google.com/spreadsheets/d/1_XEAJ7XXB6x9-zXIGncXQVUJMzCUmEkyPJjMa_K0Aps/edit?usp=drive_link). | [Link](https://drive.google.com/file/d/1kHAgYchwpXoFkH5_UEl6Nti6Z13xHzXb/view?usp=drive_link) |
-| API | [Planilla API](https://docs.google.com/spreadsheets/d/1uQV_dEze55aU7qonkqlfVjPQStEeupruTyEOftGUnlE/edit?usp=drive_link) | [Link](https://drive.google.com/file/d/1aNCtZEJEwMZbmcFGoScLc-mjT0ZdTbkI/view?usp=drive_link) |
-| E2E | [Documentación](https://drive.google.com/drive/folders/1N81isbETkTemKu2xZkTRyndzC3OLemrO) · [Evidencias](https://drive.google.com/drive/folders/1EzkdOHc9sFyKv6p1HXZrsIekSRmLLDIl) · [Planilla E2E](https://docs.google.com/spreadsheets/d/1LfcThVseJR-_LLlAropjGyvWkJ661CcP4qYwfv3MJHY/edit?usp=drive_link). |[Link](https://drive.google.com/file/d/1HD5gO33xr2Ce2vj4agHo8yZo0kf1dFNN/view?usp=drive_link)|
-| Accesibilidad | [Informe](https://drive.google.com/file/d/1CRmx4Xet3BebpbmBV2ve9f5kpkgX1w3l/view?usp=drive_link), [checklist](Entrega_AlLado_Sprint4/AlLado_Sprint4_Checklist_Accesibilidad.xlsx) y [PDF Lighthouse](https://drive.google.com/file/d/1Wqi6HDGxABymdOooRMoFX_1DABhewzWU/view?usp=drive_link). | [Link](https://drive.google.com/file/d/1bzH63Y6c4XaGFU7g6k9uO47xfuPPLyvi/view?usp=drive_link) |
-| Defectos y trazabilidad | [Matriz](https://docs.google.com/spreadsheets/d/1J42OJj_RgvnTFseuu2S3XzM814aThB58dQgNkTo-0Bs/edit?usp=drive_link) y [milestone](https://drive.google.com/file/d/1s4UPL8UBAD-9IaB6kYjgOTAM7kwR2Cs5/view?usp=drive_link). |[Link](https://drive.google.com/file/d/1Bh0LnwC49mIS4sp1c2P0XOL4-hQMn7bR/view?usp=drive_link)|
+| Backend | [Plantilla](https://docs.google.com/spreadsheets/d/1_XEAJ7XXB6x9-zXIGncXQVUJMzCUmEkyPJjMa_K0Aps/edit?usp=drive_link). | [Link](https://drive.google.com/file/d/1kHAgYchwpXoFkH5_UEl6Nti6Z13xHzXb/view?usp=drive_link) |
+| API | [Planilla](https://docs.google.com/spreadsheets/d/1uQV_dEze55aU7qonkqlfVjPQStEeupruTyEOftGUnlE/edit?usp=drive_link) | [Link](https://drive.google.com/file/d/1aNCtZEJEwMZbmcFGoScLc-mjT0ZdTbkI/view?usp=drive_link) |
+| E2E | [Plantilla](https://docs.google.com/spreadsheets/d/1etOl6Xj2srIpsW4ClUpbMig01GLxB6zIXfgfZUSveQU/edit?usp=drive_link) · [Documentacion Extra](https://drive.google.com/drive/folders/1wDERbWaQosKh1OPFpp8ezDb7sVtUs3gJ?usp=drive_link). |[Link](https://drive.google.com/file/d/1HD5gO33xr2Ce2vj4agHo8yZo0kf1dFNN/view?usp=drive_link)|
+| Accesibilidad | [Informe](https://drive.google.com/file/d/1wEckNLbHD4II2eefG5V26eEPe_WKeCCd/view?usp=drive_link), [Checklist Manual](https://docs.google.com/spreadsheets/d/1Qj47MaYSeAeGWRNDzm6Fxm3PZUfnWWfaVYywNoco7XM/edit?usp=drive_link) y [PDF Lighthouse](https://drive.google.com/file/d/15x6h4KTwpuJEkVftAmFQrHHGsFdgiFKc/view?usp=drive_link). | [Link](https://drive.google.com/file/d/1bzH63Y6c4XaGFU7g6k9uO47xfuPPLyvi/view?usp=drive_link) |
+| Defectos y trazabilidad | [Matriz](https://docs.google.com/spreadsheets/d/1upfWGXsJUYb6mopwDlfN_WzLS87qKUo8Nvl-9_izuPo/edit?usp=drive_link) y [milestone](https://drive.google.com/file/d/1vhwhOWwpM8x9brooHzO7fVD29Hfh0un2/view?usp=drive_link). |[Link](https://drive.google.com/file/d/1Bh0LnwC49mIS4sp1c2P0XOL4-hQMn7bR/view?usp=drive_link)|
 
 ### 6.2. Contenido Mínimo de la Evidencia
 
